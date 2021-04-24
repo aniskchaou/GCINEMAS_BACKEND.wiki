@@ -10,4 +10,4 @@ This project consists of developing a J2EE web application that allows viewers t
 * Last updated: May 2020
 
 ## Features
-Book cinema tickets
+* Book cinema tickets
