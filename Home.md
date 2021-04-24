@@ -11,3 +11,6 @@ This project consists of developing a J2EE web application that allows viewers t
 
 ## Features
 * Book cinema tickets
+
+## Demo
+https://cinemas-anis-kchaou-fullstack.herokuapp.com/
